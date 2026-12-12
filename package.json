@@ -1,0 +1,21 @@
+{
+  "name": "cyber-osint-scan-cli",
+  "version": "1.0.0",
+  "description": "CLI for OSINT data gathering and static code vulnerability scanning",
+  "type": "module",
+  "bin": {
+    "cyber-osint-scan": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "osint",
+    "vulnerability",
+    "scanner",
+    "cli",
+    "nodejs"
+  ],
+  "author": "Suman Mehta",
+  "license": "MIT"
+}
